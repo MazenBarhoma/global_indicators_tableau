@@ -1,0 +1,10 @@
+# Tableau temporary & recovery files
+~*.twbr
+*.twbr
+~$*.docx
+
+# Duplicate raw text copy & OS clutter
+Country Data Comparison(1).txt
+.DS_Store
+Thumbs.db
+*.tmp
