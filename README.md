@@ -6,6 +6,30 @@ Developed by **Mazen Barhoma** as **Mini-Project 3** in the **Digital Egypt Pion
 
 ---
 
+## Dashboard Preview
+
+### 1. Country Indicators Overview
+World choropleth map and Top N ranked country bar chart controlled dynamically by `Select Metric`, `Top N`, and `Min GDP` parameters, with cross-highlight from the map to the ranking.
+
+![Country Indicators Overview](screenshots/01_country_indicators_overview.png)
+
+### 2. Relationships & Patterns
+GDP per capita vs. life expectancy scatter plot (logarithmic trend line), population treemap colored by income group, `Grouping Income` × `Health Risk Level` heat map, and average life expectancy line chart.
+
+![Relationships & Patterns](screenshots/02_relationships_and_patterns.png)
+
+### 3. Anomalies & Health Insights
+Inflation box-and-whisker outlier analysis across income tiers, Top 10 countries by adult HIV prevalence (concentrated in Southern Africa), and Birth Rate vs. Infant Mortality scatter with linear trend line.
+
+![Anomalies & Health Insights](screenshots/03_anomalies.png)
+
+### 4. Conclusion
+Executive synthesis highlighting key takeaways on income-health gradients, outlier focus, and dataset limitations.
+
+![Conclusion](screenshots/04_conclusion.png)
+
+---
+
 ## Data Preparation
 
 - **Source:** `Country Data Comparison.csv` (45 indicators across 263 countries and territories; single cross-sectional snapshot with no date column).
@@ -82,6 +106,7 @@ Developed by **Mazen Barhoma** as **Mini-Project 3** in the **Digital Egypt Pion
 ├── Tableau_Mini_Project_Report.pdf   # Full project report (PDF)
 ├── Mini_Project_3_Report.docx        # Full project report (Word)
 ├── Country Data Comparison.csv       # Raw dataset
+├── screenshots/                      # High-resolution dashboard PNG exports
 ├── .gitignore
 └── README.md
 ```
